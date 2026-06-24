@@ -18,14 +18,17 @@ This project predicts California housing prices using Machine Learning and Sciki
 - Scikit-Learn
 - Joblib
 
+## Project Files
+- main.py
+- housing.csv.csv
+- input.csv
+- output.csv
+
 ## How to Run
 
 ```bash
 python main.py
 ```
-
-## Dataset
-California Housing Dataset
 
 ## Author
 Udaybhan Patel
